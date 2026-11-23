@@ -6296,5 +6296,108 @@
         { "type": "paragraph", "text": "If you want to talk through where your own business's phone traffic is losing time and how far automation can realistically close that gap, reach out through /contact." }
       ]
     }
+  },
+  {
+    "slug": "ai-vs-traditional-shoot-which-shots-to-produce-each-way",
+    "publishedAt": "2026-11-23",
+    "readTime": "6 min",
+    "category": "Ajans & Prodüksiyon",
+    "tags": ["Ajans", "Prodüksiyon", "Yapay Zeka", "Kreatif Üretim"],
+    "status": "published",
+    "relatedLinks": [
+      { "label": "Ajanslar için içerik üretimi: Luvi Agency", "href": "https://luvi.agency" },
+      { "label": "Nasıl çalışıyorum & fiyatlandırma", "href": "/process-pricing" },
+      { "label": "Kendi projen için konuşalım", "href": "/contact" }
+    ],
+    "tr": {
+      "title": "AI mi Geleneksel Çekim mi? Bir Kampanyada Hangi Planın Hangi Yöntemle Çekileceğine Nasıl Karar Verilir",
+      "excerpt": "Bir kampanyadaki her çekim planı için AI mi geleneksel çekim mi sorusunu ajansların nasıl, hangi beş kriterle cevapladığını anlatıyoruz.",
+      "content": [
+        { "type": "paragraph", "text": "Kampanya onaylandı, yayın tarihi net: altı hafta sonra. Brief'te on sekiz farklı çekim planı var — ürün detay çekimleri, model üstü giyim planları, bir de markanın kendi mağazasında geçen hero sahne. Prodüktör ekibe soruyor: 'Bunların kaçını AI ile üreteceğiz, kaçını gerçek sette çekeceğiz?' Oda sessizleşiyor, çünkü bu, her kampanyada sorulması gerektiği halde genelde göz ardı edilen basit bir soru: AI mi, geleneksel çekim mi? Karar çoğu zaman 'bütçeden ne kalırsa ona göre' veriliyor. Oysa bu, plan plan, bilinçli verilmesi gereken bir karar; doğru verildiğinde hem bütçe hem takvim hem de marka güvenliği kazanıyor." },
+        { "type": "heading", "text": "AI mi geleneksel çekim mi: bu karar pratikte nasıl veriliyor?" },
+        { "type": "paragraph", "text": "Her plan için aynı beş soruyu sormak, kararı tahminden çıkarıp sistematik hale getiriyor: Bu planda gerçek bir insan mı var, yoksa bir ürün/obje mi? Plan tek seferlik mi, yoksa kampanya boyunca onlarca varyantı mı olacak? Bu, markanın hero görseli mi — yani yanlış gittiğinde geri dönüşü pahalı olan tek kare mi — yoksa destekleyici bir sosyal medya görseli mi? Görselde okunabilir metin, logo veya ürünün kalıbı/dokusu birebir doğru görünmek zorunda mı? Ve son olarak: bu sahne gerçek bir mekân, gerçek bir oyuncu ya da markanın kendi fiziksel alanını mı gerektiriyor? Bu sorulara verilen cevaplar tek tek küçük görünse de üst üste geldiğinde planı hangi hatta koyacağını netleştiriyor. Video planlarında bu beşli listeye bir soru daha ekleniyor: sahne birkaç saniyelik statik bir kare mi, yoksa kamera hareketi ve oyuncu mimiği gibi süreklilik gerektiren bir aksiyon mu? Süreklilik gerektiren video planları şu an için çoğunlukla gerçek çekimde kalıyor." },
+        { "type": "list", "items": [
+          "Ürün/obje odaklı, tekrarlanabilir, çok varyantlı planlar → AI üretim hattına güçlü aday",
+          "İnsan içeren ama jenerik (belirli bir lokasyona bağlı olmayan) planlar → AI'a aday, referans görselle marka kimliği kilitlenir",
+          "Marka-kritik hero sahne, kampanyanın kapak görseli → genelde gerçek çekim, AI destek planlarda kullanılır",
+          "Kumaş dokusu/kalıbın birebir doğru görünmesi gereken ürün (teknik giyim, mücevher, deri) → gerçek çekim",
+          "Gerçek mekân, gerçek oyuncu veya markanın kendi mağazası/ofisi gerektiren sahne → gerçek çekim, TVN tarafında planlanır"
+        ] },
+        { "type": "paragraph", "text": "Bu beş soru bir formül değil, bir elemeden geçiriyor — çoğu kampanyada planların önemli bir kısmı ilk iki kategoriye düşüyor, geri kalanı üçüncü ve dördüncü kategoride kalıyor. İşin püf noktası, bu ayrımı brief geldiği gün yapmak; prodüksiyon takvimi başladıktan sonra 'bunu da AI'a çevirelim' demek, hem referans toplama hem stil kilidi için harcanan zamanı boşa akıtıyor. Aynı şekilde tersi de geçerli: bir planı 'belki AI yetmez' diye baştan gerçek çekime almak, aslında AI hattında bir günde çözülebilecek bir işi haftalara yayabiliyor. Üstüne bir de maliyet farkı var: AI hattına giden bir planın maliyeti bir gerçek çekim gününün küçük bir kesri kadar oluyor, bu da elemeye zaman ayırmayı kolay kararlardan daha mantıklı kılıyor." },
+        { "type": "heading", "text": "Gerçek bir senaryo: bir spor ayakkabı markasının sezon kampanyası" },
+        { "type": "paragraph", "text": "Örnek bir brief: yeni sezon koşu ayakkabısı, on sekiz plan isteniyor — altısı ürün detay çekimi (farklı renk, açı, zemin), altısı model üstü giyim planı (günlük kullanım sahneleri), ikisi markanın flagship mağazasında geçen hero sahne, dördü de sosyal medya için kısa, tekrar kullanılabilir varyant. İlk elemede: altı ürün detay planı ve dört sosyal medya varyantı — toplam on plan — AI hattına ayrılıyor. Model üstü giyim planlarının dördü AI'da üretiliyor, ikisi (ayakkabının esnediği, kumaşın gerçek ışıkta davrandığı yakın plan) gerçek çekimde kalıyor. İki hero sahne, flagship mağazanın kendisi gerektiği için TVN'nin prodüksiyon takvimine giriyor." },
+        { "type": "paragraph", "text": "İlk AI çıktısında bir sorun çıkıyor: ürünün tabanındaki logo, farklı açılarda hafifçe bozuk görünüyor — marka kılavuzundaki logo dosyası referans olarak verilmiş ama model, üç boyutlu yüzeyde logoyu doğru bükmemiş. Çözüm, o kareleri yeniden üretmek değil, sadece logo bölgesini düzeltmek oluyor; stil kilidi ve referans seti sabit kalıyor, sadece ilgili bölge yeniden işleniyor. Bu düzeltme bir günden az sürüyor — gerçek bir çekimde aynı hatayı fark edip reshoot planlamak haftalar alırdı, çünkü mekân ve ekip yeniden ayarlanmak zorunda kalırdı." },
+        { "type": "paragraph", "text": "Takvimde değişen şey şu: on sekiz planın normalde gerektirdiği üç günlük stüdyo + lokasyon çekimi, iki sahneye düşüyor; geri kalan on altı plan üç iş günü içinde AI hattından çıkıyor. Toplam üretim süresi altı haftadan üç haftaya iniyor, kalan üç hafta revizyon ve medya planlamasına ayrılabiliyor. Bütçe tarafında da hikaye benzer: stüdyo/lokasyon kalemi iki sahneye indiği için prodüksiyon bütçesinin önemli bir kısmı revizyon döngüsüne ve ek varyant üretimine kaydırılabiliyor — kesilen değil, yeniden dağıtılan bir bütçe." },
+        { "type": "paragraph", "text": "Dört sosyal medya varyantından biri, markanın farklı pazarlarda farklı dillerde yayınlanması gerektiği için AI hattında yalnızca metin katmanı değiştirilerek altı dile uyarlanıyor — aynı kare, aynı stil kilidi, sadece üstteki yazı değişiyor. Gerçek çekimde bu altı varyant, altı ayrı prodüksiyon günü anlamına gelirdi." },
+        { "type": "heading", "text": "Nasıl kurulur (kısaca)" },
+        { "type": "list", "items": [
+          "Brief geldiğinde her planı beş soruyla etiketle — AI hattı, gerçek çekim veya hibrit",
+          "AI'a giden planlar için marka kılavuzunu (logo, renk, yazı tipi, ürün referans görselleri) tek bir stil kilidi olarak tanımla",
+          "Gerçek çekim gerektiren planları TVN'nin prodüksiyon takvimine en baştan yerleştir, AI hattının teslim tarihine göre değil",
+          "İlk AI çıktısını sanat yönetmeni onayından geçir; hata varsa bölgesel düzeltme (inpainting) ile çöz, baştan üretme",
+          "Onay ve varlık yönetimini tek panelde topla — bu noktada operasyonu Orni'nin kurduğu sistem taşıyor"
+        ] },
+        { "type": "stats", "items": [
+          { "label": "Planların AI hattına ayrılan oranı", "value": "%40–65 (ürün/sektöre göre)" },
+          { "label": "Hibrit üretimde toplam takvim kısalması", "value": "2–4 hafta" },
+          { "label": "AI çıktısında bölgesel düzeltme süresi", "value": "saatler, günler değil" }
+        ] },
+        { "type": "heading", "text": "Sık Sorulan Sorular" },
+        { "type": "subheading", "text": "Bir planı AI ile mi yoksa gerçek çekimle mi üreteceğime nasıl karar veririm?" },
+        { "type": "paragraph", "text": "Beş soruyu sırayla sor: insan mı obje mi, tekrarlanabilir mi, hero mu destek mi, doku/metin birebir doğru olmak zorunda mı, gerçek mekân/oyuncu gerekiyor mu. Çoğu ürün odaklı ve çok varyantlı plan AI'a, marka-kritik ve dokunsal detay gerektiren planlar gerçek çekime gidiyor. Emin olamadığın planları önce küçük bir AI testiyle dene, sonuç yetmiyorsa gerçek çekime al — bu, baştan net karar veremediğin durumlarda zaman kaybettirmeyen tek yol." },
+        { "type": "subheading", "text": "Aynı kampanyada iki yöntemi karıştırmak marka tutarlılığını bozar mı?" },
+        { "type": "paragraph", "text": "Bozmuyor, eğer stil kilidi (renk, ışık, kompozisyon mantığı) her iki hatta da aynı referans setinden besleniyorsa. Riskli olan, AI planlarını ayrı bir ekibin kendi yorumuyla üretmesi; doğru kurulum, aynı sanat yönetmeninin hem gerçek çekimi hem AI çıktısını aynı kılavuzla onaylaması. Pratikte bu, iki hattın çıktısını yan yana koyup ışık ve renk sıcaklığının birbirini tutup tutmadığını kontrol eden tek bir onay adımı anlamına geliyor." },
+        { "type": "subheading", "text": "Hangi çekimler kesinlikle gerçek sette kalmalı?" },
+        { "type": "paragraph", "text": "Markanın kendi fiziksel mekânını (mağaza, ofis, üretim tesisi) gösteren sahneler, gerçek bir oyuncunun duygusal performansını gerektiren planlar ve kumaşın/kalıbın gerçek ışıkta birebir doğru görünmesi gereken hero ürün çekimleri. Bir mücevher markasının taşın parıltısını veya bir dış giyim markasının kumaşın gerçek dökümünü verdiği kapak görseli de bu kategoriye giriyor — bunlar listede her zaman gerçek çekim tarafında kalıyor, AI burada bir ikame değil." },
+        { "type": "subheading", "text": "Bu karar sürecini ajans tarafında kim yürütüyor, bir yazılım mı gerekiyor?" },
+        { "type": "paragraph", "text": "Karar sanat yönetmeninde kalıyor, ama her planın hangi hatta gittiğini, hangi aşamada olduğunu ve kimin onayladığını takip etmek için tek bir panel gerekiyor — brief geldiğinde dağınık bir Excel/WhatsApp karışımı yerine. Bu, AI üretiminden çok daha sıradan bir yazılım problemi ve genelde Orni tarafında çözülüyor." },
+        { "type": "paragraph", "text": "Bu beş soruyu kendi kampanyana uygulamak istiyorsan, en hızlı yol bir brief üzerinden konuşmak: hangi planların AI hattına, hangilerinin TVN'nin setine gideceğini birlikte çıkarıp gerçek bir takvim ve bütçe teklifiyle geri döneriz. Brief'ini https://luvi.agency üzerinden paylaşabilirsin." }
+      ]
+    },
+    "en": {
+      "title": "AI or Traditional Shoot? How Agencies Decide Which Shots to Produce Each Way",
+      "excerpt": "How agencies answer the AI-or-traditional-shoot question for every shot in a campaign, using five concrete criteria.",
+      "content": [
+        { "type": "paragraph", "text": "The campaign is approved, the launch date is fixed six weeks out. The brief lists eighteen different shots — product detail frames, on-model wear shots, and a hero scene set inside the brand's own flagship store. The producer asks the room: 'How many of these do we generate with AI, and how many do we shoot on a real set?' The room goes quiet, because this is a question every campaign should answer and usually doesn't: AI or a traditional shoot? The call tends to get made by whatever budget is left over. That's backwards. This is a decision that should be made shot by shot, deliberately, and getting it right saves budget, calendar time, and brand risk all at once." },
+        { "type": "heading", "text": "AI or traditional shoot: how is this decision actually made?" },
+        { "type": "paragraph", "text": "Asking the same five questions for every shot turns the call from a guess into something systematic: Does this shot feature a real person, or a product/object? Is it a one-off, or will it need dozens of variants through the campaign? Is this the brand's hero image — the single frame that's expensive to get wrong — or a supporting social asset? Does the shot need legible text, a logo, or a product's exact fabric/fit to read correctly? And finally: does this scene require a real location, a real actor, or the brand's own physical space? Each answer looks small on its own, but stacked together they make it obvious which line a shot belongs on. Video shots add one more question to this list: is the shot a few seconds of a static frame, or does it involve continuous action like camera movement and an actor's expression? For now, continuity-heavy video shots mostly stay on a real shoot." },
+        { "type": "list", "items": [
+          "Product/object-focused, repeatable, multi-variant shots → a strong candidate for the AI line",
+          "Shots with people but generic in context (not tied to a specific location) → a candidate for AI, with brand identity locked via reference images",
+          "Brand-critical hero scene, the campaign's cover image → usually a real shoot, AI handles the supporting shots around it",
+          "Products where fabric texture or fit has to read exactly right (technical wear, jewelry, leather) → real shoot",
+          "Scenes requiring a real location, a real actor, or the brand's own store/office → real shoot, planned on TVN's side"
+        ] },
+        { "type": "paragraph", "text": "These five questions aren't a formula, they're a filter — in most campaigns a meaningful share of shots falls into the first two categories, and the rest sit in the third and fourth. The trick is making this split on the day the brief lands. Deciding 'let's switch this one to AI too' after the production calendar has already started wastes the time it takes to gather reference material and lock a style guide properly. The reverse mistake costs just as much: routing a shot to a real shoot out of caution when AI could have handled it in a day stretches a simple job into weeks for no reason. A shot on the AI line also costs a small fraction of a real shooting day, which is reason enough to spend the time filtering properly." },
+        { "type": "heading", "text": "A real scenario: a running shoe brand's seasonal campaign" },
+        { "type": "paragraph", "text": "Take a sample brief: a new-season running shoe, eighteen shots requested — six product detail frames (different colors, angles, surfaces), six on-model wear shots (everyday-use scenes), two hero shots set inside the brand's flagship store, and four short, reusable variants for social. On the first pass: the six product detail shots and the four social variants — ten shots total — go to the AI line. Four of the six on-model shots are generated with AI; two (close-ups where the shoe flexes and the fabric behaves under real light) stay as a real shoot. The two hero shots, because they need the flagship store itself, go onto TVN's production calendar." },
+        { "type": "paragraph", "text": "The first AI pass surfaces a problem: the logo on the sole looks slightly warped at certain angles — the brand guideline's logo file was given as a reference, but the model didn't wrap it correctly onto the curved surface. The fix isn't regenerating those frames; it's correcting just the logo region. The style lock and reference set stay fixed, only that area gets reprocessed. That fix takes less than a day — on a real shoot, catching and reshooting the same error would have taken weeks, since location and crew would have had to be rebooked." },
+        { "type": "paragraph", "text": "Here's what changes on the calendar: the three days of studio-plus-location shooting that all eighteen shots would normally require drops to two shots on location; the remaining sixteen come out of the AI line within three business days. Total production time goes from six weeks to three, and the three weeks saved go straight into revision rounds and media planning instead. The budget story is similar: with the studio/location line item down to two shots, a meaningful share of the production budget shifts into revision cycles and extra variants — reallocated, not just cut." },
+        { "type": "paragraph", "text": "One of the four social variants also needs to run in different markets in different languages, so the AI line swaps just the text layer and adapts it into six languages — same frame, same style lock, only the copy changes. On a real shoot, those six variants would have meant six separate production days." },
+        { "type": "heading", "text": "How to set this up (briefly)" },
+        { "type": "list", "items": [
+          "Tag every shot against the five questions the moment the brief lands — AI line, real shoot, or hybrid",
+          "For shots going to AI, define the brand guideline (logo, color, typography, product reference images) as a single style lock",
+          "Put real-shoot shots on TVN's production calendar first, scheduled around location and talent availability, not around the AI line's delivery date",
+          "Route the first AI pass through art-direction approval; if something's wrong, fix it with a regional correction (inpainting) instead of regenerating from scratch",
+          "Keep approval and asset management in one panel — this is the operational layer Orni builds"
+        ] },
+        { "type": "stats", "items": [
+          { "label": "Share of shots routed to the AI line", "value": "40–65% (depends on product/category)" },
+          { "label": "Calendar time saved on a hybrid shoot", "value": "2–4 weeks" },
+          { "label": "Time to fix a regional error in an AI output", "value": "hours, not days" }
+        ] },
+        { "type": "heading", "text": "Frequently Asked Questions" },
+        { "type": "subheading", "text": "How do I decide whether a shot should be AI-generated or really shot?" },
+        { "type": "paragraph", "text": "Run the five questions in order: person or object, one-off or repeatable, hero or supporting, does texture/text need to read exactly right, does it need a real location or actor. Most product-focused, multi-variant shots go to AI; brand-critical shots with tactile detail go to a real shoot. For anything you're unsure about, test it small on AI first and move it to a real shoot if the result doesn't hold up — that's the only approach that doesn't waste time on shots you can't call upfront." },
+        { "type": "subheading", "text": "Does mixing both methods in the same campaign break brand consistency?" },
+        { "type": "paragraph", "text": "Not if the style lock — color, light, composition logic — feeds both lines from the same reference set. The risk is letting a separate team interpret the AI shots on their own; the right setup has the same art director approving both the real shoot and the AI output against one guideline. In practice that means one review step where both lines' outputs sit side by side and get checked for matching light and color temperature." },
+        { "type": "subheading", "text": "Which shots should always stay on a real set?" },
+        { "type": "paragraph", "text": "Scenes inside the brand's own physical space (store, office, facility), shots that need a real actor's emotional performance, and hero product shots where fabric or fit has to read exactly right under real light. A jewelry brand's cover shot of a stone catching the light, or an outerwear brand's shot of how a fabric actually drapes, fall into this category too — these stay on the real-shoot side every time, AI isn't a substitute here." },
+        { "type": "subheading", "text": "Who runs this decision process on the agency side, do you need software for it?" },
+        { "type": "paragraph", "text": "The call stays with the art director, but tracking which line each shot is on, what stage it's at, and who's approved it needs one shared panel instead of a scattered mix of spreadsheets and chat threads once a brief lands. That's a far more ordinary software problem than the AI production itself, and it's usually what Orni ends up building." },
+        { "type": "paragraph", "text": "If you want to run these five questions against your own campaign, the fastest way is to talk through a real brief — we'll map out which shots go to the AI line, which go onto TVN's set, and come back with an actual calendar and budget. Share your brief at https://luvi.agency." }
+      ]
+    }
   }
 ]
