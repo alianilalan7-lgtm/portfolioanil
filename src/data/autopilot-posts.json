@@ -6399,5 +6399,104 @@
         { "type": "paragraph", "text": "If you want to run these five questions against your own campaign, the fastest way is to talk through a real brief — we'll map out which shots go to the AI line, which go onto TVN's set, and come back with an actual calendar and budget. Share your brief at https://luvi.agency." }
       ]
     }
+  },
+  {
+    "slug": "luvibot-ai-model-selection-prompt-writing-guide",
+    "publishedAt": "2026-11-25",
+    "readTime": "7 min",
+    "category": "AI Araçları",
+    "tags": ["LUVI Creator", "LuviBot", "Prompt", "Model Seçimi"],
+    "status": "published",
+    "relatedLinks": [
+      { "label": "AI içerik stüdyosu: LUVI Creator", "href": "https://www.luvicreator.com" },
+      { "label": "Nasıl çalışıyorum & fiyatlandırma", "href": "/process-pricing" },
+      { "label": "Kendi projen için konuşalım", "href": "/contact" }
+    ],
+    "tr": {
+      "title": "LuviBot Nasıl Çalışır? Doğru Modeli Seçip Senin Yerine Prompt Yazan Asistan",
+      "excerpt": "LuviBot, işini düz Türkçe tarif ettiğinde 180+ modelden doğrusunu seçip prompt'u senin yerine yazıyor — gerçek bir işle adım adım anlatıyorum.",
+      "content": [
+        { "type": "paragraph", "text": "Bir müşterin var: beş ürün görseli, iki gün içinde Instagram'a çıkması gerekiyor. LUVI Creator'a giriyorsun, karşına 180'den fazla model çıkıyor — hangisi ürün fotoğrafı için uygun, hangisi portre için, hangisi video için, hiç bilmiyorsun. Prompt yazmak da başka bir dert: 'profesyonel ürün fotoğrafı' yazdığında çıkan sonuç ya çok jenerik oluyor ya da markanın rengine, ışığına hiç uymuyor. LuviBot tam bu noktada devreye giriyor: işini birkaç cümleyle tarif ettiğinde hangi modelin bu iş için doğru olduğunu seçiyor ve prompt'u senin yerine yazıyor." },
+        { "type": "heading", "text": "LuviBot nasıl çalışır: model seçimi ve prompt yazımı" },
+        { "type": "paragraph", "text": "LuviBot'a verdiğin girdi üç parçadan oluşur: işin ne olduğunu anlatan düz bir açıklama, varsa bir referans görsel (ürün fotoğrafı, marka rengi, önceki bir çıktı) ve çıktının nerede kullanılacağı (sosyal medya karesi, ürün sayfası, reklam formatı gibi). Bu girdiden önce işi bir kategoriye yerleştiriyor — görsel mi, video mu, ses mi, 3D mi — sonra o kategorinin içinde iş tipine en uygun modeli seçiyor: bir ürün fotoğrafı ile bir illüstrasyon ya da bir portre, aynı kategoride olsa bile farklı modellere gidiyor, çünkü her modelin güçlü olduğu alan farklı." },
+        { "type": "paragraph", "text": "Model seçildikten sonra asıl iş başlıyor: prompt'u yazmak. LuviBot burada senin tarifini; kompozisyon (ürün kadrajda nerede duruyor), ışık (stüdyo ışığı mı gün ışığı mı), stil (minimal mi dolu mu) ve kaçınılması gereken unsurlar (örneğin markaya ait olmayan bir arka plan rengi) gibi somut parametrelere çeviriyor. Tarifin net değilse — mesela 'ürün görseli istiyorum' deyip arka planı belirtmezsen — LuviBot önce kısa bir açıklayıcı soru sorar: stüdyo beyazı mı, yoksa yaşam alanı sahnesi mi? Bu, aradan prompt mühendisliği bilgisini çıkarıyor; senden istediği tek şey işi anlaşılır biçimde anlatman." },
+        { "type": "paragraph", "text": "Bir iş birden fazla model tipine uygunsa LuviBot bunu da gizlemiyor: hangi modeli neden seçtiğini kısa bir cümleyle açıklıyor, mesela 'bu iş için ürün+sahne modelini seçtim çünkü hem ürünü hem arka planı aynı anda üretmen gerekiyor.' İlk çıktı tam istediğin gibi değilse model değiştirip baştan başlamana gerek yok — 'daha sıcak tonlar', 'arka planı sadeleştir' gibi bir geri bildirimi yazıp gönderiyorsun, LuviBot prompt'u bu geri bildirime göre güncelliyor ve aynı model üzerinden yeni bir deneme üretiyor. Bu döngü, prompt'u elle yeniden yazıp aradaki ince ayarı tek tek denemekten çok daha hızlı." },
+        { "type": "heading", "text": "Gerçek bir iş: ürün fotoğrafından sosyal medya görseline" },
+        { "type": "paragraph", "text": "Serbest çalışan bir tasarımcısın, küçük bir kozmetik markası müşterin var. Elinde tek bir şey var: ürünün beyaz fon üzerinde çekilmiş stüdyo fotoğrafı. İstenen: Instagram için beş farklı yaşam alanı sahnesi — banyo rafı, makyaj masası, çanta içi gibi. Ürünü referans olarak yüklüyorsun, işi tek cümlede tarif ediyorsun: 'bu ürünü gün ışığı alan, sıcak tonlu bir banyo rafında göster, marka rengi olan açık pembe korunsun.' LuviBot ürün fotoğrafı + sahne kurulumu için uygun model tipini seçiyor, prompt'u kompozisyon ve ışık detaylarıyla kuruyor, beş varyantı tek seferde toplu üretim (batch) ile çıkarıyor — beşini sırayla tek tek beklemek yerine hepsi aynı anda hazır oluyor." },
+        { "type": "paragraph", "text": "İlk çıktıda dört görsel iyi geliyor, ama birinde arka plan rengi markanın açık pembesinden biraz saptı — ton daha mora kaymış. Burada baştan yeniden üretmek yerine inpainting'e geçiyorsun: sadece arka plan bölgesini seçip rengi düzeltmesini istiyorsun, ürünün kendisi ve kompozisyon aynı kalıyor. İki dakika içinde beşinci görsel de onaylanıyor. Normalde bu iş bir stüdyo rezervasyonu, sahne kurulumu ve çekim günü gerektirirdi; burada brief'ten teslime geçen süre bir günün çok altında kalıyor." },
+        { "type": "heading", "text": "İkinci örnek: video işinde model seçimi nasıl değişir" },
+        { "type": "paragraph", "text": "Aynı müşteri bir hafta sonra farklı bir iş getiriyor: ürünü elinde tutan bir elin kısa, sosyal medya için kullanılabilecek bir tanıtım videosu. Burada tarif değişiyor — 'bu ürünü elde tutan kısa bir tanıtım klibi istiyorum, ürün hareket ederken marka logosu okunaklı kalsın' yazıyorsun. LuviBot bu kez görsel kategorisine değil video kategorisine gidiyor ve orada da tek bir modele değil, işin süresine ve hareket karmaşıklığına göre doğru modele yöneliyor: beş-sekiz saniyelik, tek bir hareket içeren bir klip için seçilen model, yirmi saniyelik ve sahne değişimi olan bir iş için seçilenden farklı. Videoyu sıfırdan değil, az önce onayladığın ürün görselinden başlatmak istersen bir workflow node ekleyip görseli videoya zincirliyorsun — iki iş ayrı ayrı değil, tek bir akışın parçası gibi ilerliyor." },
+        { "type": "paragraph", "text": "Çıkan ilk klipte ürün hareketi doğal ama logo bir anlık karede hafif bulanıklaşıyor — metin ve logo netliği, görsellerden daha hassas bir nokta. Burada video için inpainting mantığı yok, bunun yerine prompt'a 'logo her karede net ve sabit kalsın' notunu ekleyip yeniden üretiyorsun; ikinci deneme sorunu çözüyor. Bu, video üretiminde görsellere kıyasla bir tur daha fazla deneme gerekebileceğini gösteren tipik bir örnek." },
+        { "type": "heading", "text": "Nasıl kullanılır (kısaca)" },
+        { "type": "list", "items": [
+          "İşini tek, somut cümlede tarif et: ürün, ortam, kullanılacağı yer.",
+          "Elindeki referans görseli veya marka rengini ekle — LuviBot stil kilidini ona göre kurar.",
+          "LuviBot'un önerdiği model ve prompt'la önce bir deneme çıkışı al, hiçbir şeyi elle değiştirmeden.",
+          "Sonuç yanlışsa baştan üretmek yerine inpainting ile sadece o bölgeyi düzelt.",
+          "Beğendiğin kombinasyonu not al; aynı müşteri için tekrar ürettiğinde referans olarak kullan.",
+          "Ekip içinde çalışıyorsan, kombinasyonu TEAMS kütüphanesine kaydet — aynı müşteri için üreten herkes aynı noktadan başlar."
+        ] },
+        { "type": "stats", "items": [
+          { "label": "Model + prompt seçimi (elle)", "value": "10-20 dakika" },
+          { "label": "Model + prompt seçimi (LuviBot ile)", "value": "1-3 dakika" },
+          { "label": "Hatalı bölgeyi düzeltme (inpainting ile)", "value": "1-2 dakika" }
+        ] },
+        { "type": "heading", "text": "Dürüst sınırlar ve kredi maliyeti" },
+        { "type": "paragraph", "text": "LuviBot doğru modeli ve iyi bir prompt'u bulur, ama her şeyi çözmez. Marka kılavuzundaki çok ince renk toleransları, elin veya küçük metnin kesin okunaklılığı gibi konularda ilk çıktı bazen tam oturmaz — bu durumda inpainting ile düzeltme ya da ikinci bir deneme gerekir, LuviBot bu düzeltmeyi otomatik yapmaz, sana araç olarak sunar. Çok ürünlü, karmaşık kompozisyonlu sahnelerde (örneğin aynı karede beş farklı ürün ve her birinde ayrı bir etiket metni) de ilk denemede her detayın tam oturmasını beklemek gerçekçi değil; burada da parça parça düzeltme, baştan üretmekten daha hızlı sonuç verir. Kredi tarafında kesin bir rakam vermek yanıltıcı olur çünkü model tipine ve çözünürlüğe göre değişir; ama genel eğilim şu: tek bir görsel denemesi düşük, tek haneli kredi aralığında kalır, video üretimi bunun birkaç katına çıkar. Beş varyantlık bir iş gibi küçük bir paket, bir stüdyo seansının maliyetiyle kıyaslanamayacak kadar düşük kalır." },
+        { "type": "heading", "text": "Sık Sorulan Sorular" },
+        { "type": "subheading", "text": "LuviBot prompt yazmayı tamamen ortadan kaldırıyor mu?" },
+        { "type": "paragraph", "text": "Hayır, tarif etmen gereken şey hâlâ var: ne istediğini anlaşılır biçimde söylemen gerekiyor. Ama prompt mühendisliği bilmene, 'hangi kelime hangi stili tetikler' gibi bir birikime ihtiyacın kalmıyor — LuviBot bu çeviriyi senin yerine yapıyor." },
+        { "type": "subheading", "text": "LuviBot hangi model türlerini önerebilir?" },
+        { "type": "paragraph", "text": "İşin tipine göre görsel, video, ses veya 3D kategorilerinden birini seçiyor, sonra o kategorideki 180+ modelden işine en uygun olanına yönleniyor. Bir ürün fotoğrafı ile bir seslendirme işi aynı akıştan geçse de tamamen farklı modellere gider." },
+        { "type": "subheading", "text": "Önerilen modeli veya prompt'u kendim değiştirebilir miyim?" },
+        { "type": "paragraph", "text": "Evet. LuviBot bir başlangıç noktası veriyor; ince ayar istiyorsan prompt'u elle düzenleyebilir, farklı bir model deneyebilir veya sonucu workflow içinde bir sonraki adıma (örneğin görselden videoya) bağlayabilirsin." },
+        { "type": "subheading", "text": "LuviBot yanlış model seçerse ne oluyor?" },
+        { "type": "paragraph", "text": "Bu, özellikle tarifin belirsiz olduğu işlerde olabiliyor. Çözüm baştan başlamak değil: 'bu bir ürün görseli değil, illüstrasyon olsun' gibi düzeltmeyi yazdığında LuviBot öneriyi güncelliyor ve yeni modeli neden seçtiğini tekrar açıklıyor. Birkaç kez aynı tür işi tarif ettikten sonra, hangi kelimelerin hangi model ailesini tetikledigini sen de öğreniyorsun ve düzeltme ihtiyacı azalıyor." },
+        { "type": "paragraph", "text": "Elindeki bir işi bugün LuviBot'a tarif edip ne kadar hızlı sonuç aldığını görmek istersen, LUVI Creator'da bir hesap açıp ilk görselini kendin çıkarabilirsin — https://www.luvicreator.com." }
+      ]
+    },
+    "en": {
+      "title": "How LuviBot Works: The Assistant That Picks Your Model and Writes Your Prompt",
+      "excerpt": "LuviBot reads your plain-language task, picks the right model from 180+ options, and writes the prompt for you — walked through on a real job.",
+      "content": [
+        { "type": "paragraph", "text": "You have a client job: five product images, due on Instagram in two days. You open LUVI Creator and 180+ models are staring back at you — you have no idea which one is right for product photography, which for portraits, which for video. Writing the prompt is its own problem too: type \"professional product photo\" and the result is either generic or doesn't match the brand's colors and light at all. This is exactly where LuviBot steps in: describe the job in a few plain sentences, and it figures out which model fits and writes the prompt for you." },
+        { "type": "heading", "text": "How LuviBot works: picking the model and writing the prompt" },
+        { "type": "paragraph", "text": "What you give LuviBot has three parts: a plain description of the job, an optional reference (a product photo, a brand color, a past output), and where the result will be used (a social square, a product page, an ad format). From that input it first places the job in a category — image, video, voice, or 3D — then picks the model inside that category best suited to the job type: a product photo and an illustration and a portrait can all sit in the same category but still route to different models, because each model is strong at a different thing." },
+        { "type": "paragraph", "text": "Once the model is picked, the real work starts: writing the prompt. LuviBot turns your description into concrete parameters — composition (where the product sits in frame), light (studio light or daylight), style (minimal or busy), and what to avoid (an off-brand background color, for instance). If your description is vague — say you just write \"I want a product shot\" without naming a background — LuviBot asks a short clarifying question first: studio white, or a lived-in scene? That removes the need for prompt-engineering knowledge; all it asks of you is a description it can understand." },
+        { "type": "paragraph", "text": "If a job fits more than one model type, LuviBot doesn't hide that either — it tells you which one it picked and why, in a short line like \"I went with the product-plus-scene model because you need the product and the background generated together.\" If the first result isn't quite right, you don't need to pick a different model and start over — you write feedback like \"warmer tones\" or \"simplify the background,\" and LuviBot updates the prompt and runs a new attempt on the same model. That loop is a lot faster than rewriting the prompt by hand and guessing at the fine adjustment yourself." },
+        { "type": "heading", "text": "A real job: from product photo to social content" },
+        { "type": "paragraph", "text": "You're a freelance designer with a small cosmetics brand as a client. All you have is one studio shot of the product on a white background. The ask: five different lifestyle scenes for Instagram — a bathroom shelf, a vanity, inside a bag. You upload the product as a reference and describe the job in one line: \"show this product on a warm-toned bathroom shelf with daylight, keep the brand's light pink exactly as it is.\" LuviBot picks the right model type for product-plus-scene work, builds the prompt with composition and lighting detail, and runs all five variants as one batch — instead of waiting on each one in turn, all five land at once." },
+        { "type": "paragraph", "text": "Four of the first five come out right, but one has drifted — the background pink has shifted slightly toward purple. Instead of regenerating from scratch, you switch to inpainting: select just the background region and ask it to correct the color, while the product itself and the composition stay untouched. Two minutes later the fifth image is approved too. A job like this would normally need a studio booking, a scene build, and a shoot day; here the time from brief to delivery stays well under a day." },
+        { "type": "heading", "text": "A second example: how model choice changes for a video job" },
+        { "type": "paragraph", "text": "The same client comes back a week later with a different job: a short, social-ready promo clip of a hand holding the product. The description changes too — you write \"I want a short promo clip of a hand holding this product, keep the brand logo legible while the product moves.\" This time LuviBot routes to the video category instead of image, and even within video it doesn't pick one fixed model — it picks based on the job's length and how much motion is involved: the model chosen for a five-to-eight-second clip with one simple motion is different from the one it would choose for a twenty-second clip with a scene change. Rather than starting the video from nothing, you add a workflow node and chain it off the product image you just approved — the two jobs run as one connected flow instead of two separate ones." },
+        { "type": "paragraph", "text": "The first clip comes back with natural product motion, but the logo blurs slightly in one frame — text and logo clarity is a more delicate point in video than in stills. There's no inpainting equivalent for video, so instead you add a note to the prompt — \"keep the logo sharp and steady in every frame\" — and regenerate; the second attempt fixes it. That's a fairly typical pattern: video jobs tend to need one extra round compared to stills." },
+        { "type": "heading", "text": "How to use it (in short)" },
+        { "type": "list", "items": [
+          "Describe the job in one concrete sentence: the product, the setting, where it will run.",
+          "Add a reference image or brand color — LuviBot builds the style lock around it.",
+          "Run the first attempt exactly as LuviBot suggests the model and prompt, without editing anything.",
+          "If something's off, fix just that region with inpainting instead of regenerating from scratch.",
+          "Save the combination that works; reuse it as a reference the next time you produce for the same client.",
+          "If you work with a team, save the combination to the TEAMS library so everyone producing for that client starts from the same point."
+        ] },
+        { "type": "stats", "items": [
+          { "label": "Model + prompt choice (manual)", "value": "10-20 minutes" },
+          { "label": "Model + prompt choice (with LuviBot)", "value": "1-3 minutes" },
+          { "label": "Fixing one region (inpainting)", "value": "1-2 minutes" }
+        ] },
+        { "type": "heading", "text": "Honest limits and credit cost" },
+        { "type": "paragraph", "text": "LuviBot finds the right model and a good prompt, but it doesn't solve everything. Very fine color tolerances against a brand guideline, or exact legibility of hands or small text, sometimes don't land perfectly on the first try — that calls for an inpainting fix or a second attempt; LuviBot hands you the tool, it doesn't auto-correct this for you. Dense, multi-product compositions (say five different products in one frame, each with its own label text) are another case where expecting every detail to land on the first try isn't realistic — fixing region by region still beats regenerating from scratch here too. Giving an exact credit figure would be misleading since it depends on model type and resolution, but the general pattern holds: a single image attempt stays in a low, single-digit credit range, and video generation runs a few times higher than that. A small job like five variants stays far below what a studio session would cost." },
+        { "type": "heading", "text": "FAQ" },
+        { "type": "subheading", "text": "Does LuviBot remove prompt writing entirely?" },
+        { "type": "paragraph", "text": "No — you still need to describe what you want in a way that makes sense. What you no longer need is prompt-engineering knowledge, the kind of \"which word triggers which style\" experience; LuviBot does that translation for you." },
+        { "type": "subheading", "text": "Which model types can LuviBot recommend?" },
+        { "type": "paragraph", "text": "Based on the job type it picks one of image, video, voice, or 3D, then routes within that category to the model from the 180+ lineup best suited to your specific task. A product photo and a voiceover job might pass through the same flow but land on completely different models." },
+        { "type": "subheading", "text": "Can I change the model or prompt it suggests?" },
+        { "type": "paragraph", "text": "Yes. LuviBot gives you a starting point — if you want finer control you can edit the prompt by hand, try a different model, or chain the result into a workflow's next step, like turning that image into a video." },
+        { "type": "subheading", "text": "What happens if LuviBot picks the wrong model?" },
+        { "type": "paragraph", "text": "That can happen, especially when the description is ambiguous. The fix isn't starting over — writing a correction like \"this isn't a product shot, make it an illustration\" makes LuviBot update its suggestion and explain again why it picked the new model. After describing a few similar jobs, you start learning which words trigger which model family yourself, and the need for corrections drops." },
+        { "type": "paragraph", "text": "If you want to describe today's job to LuviBot and see how fast you actually get a usable result, open an account on LUVI Creator and run your first image yourself — https://www.luvicreator.com." }
+      ]
+    }
   }
 ]
