@@ -7389,5 +7389,117 @@
         { "type": "paragraph", "text": "If \"is this format approved yet\" still means digging through a Slack or WhatsApp thread on your team, let's have that conversation around your own campaign — bring your brief, and let's look together at how production, approval and publishing can actually live in one panel at Luvi Agency." }
       ]
     }
+  },
+  {
+    "slug": "ai-social-media-content-weekly-routine",
+    "publishedAt": "2026-12-23",
+    "readTime": "6 min",
+    "category": "Yapay Zeka İçerik Üretimi",
+    "tags": ["Sosyal Medya", "LUVI Creator", "Batch Üretim", "İçerik Üretimi"],
+    "status": "published",
+    "relatedLinks": [
+      { "label": "AI içerik stüdyosu: LUVI Creator", "href": "https://www.luvicreator.com" },
+      { "label": "50 ürün görselini tek seferde çıkarmak", "href": "/blog/batch-ai-product-photography-50-products" },
+      { "label": "Kendi projen için konuşalım", "href": "/contact" }
+    ],
+    "tr": {
+      "title": "Sosyal Medya İçeriğini Haftada İki Saate İndiren Üretim Rutini",
+      "excerpt": "Sosyal medya içeriğini her hafta son dakikaya bırakmak zorunda değilsin; dört adımlık bir rutinle haftalık seti birkaç saate indirebilirsin.",
+      "content": [
+        { "type": "paragraph", "text": "Pazartesi sabahı paylaşılacak görsel cuma akşamı hâlâ \"bir ara hallederiz\" listesinde duruyor, cumartesi biri oturup aceleyle üç görsel çıkarıyor, pazar gecesi yarım yamalak kırpılmış hâlde yayına giriyor. Bu tabloyu üç kişilik bir ekip de yaşıyor, tek başına çalışan bir freelancer da — sosyal medya içeriği nadiren \"üretilemediği\" için gecikiyor, neredeyse her zaman son ana kadar planlanmadığı için gecikiyor." },
+        { "type": "heading", "text": "Sorun hız değil, düzen" },
+        { "type": "paragraph", "text": "AI ile görsel üretmek artık dakikalar sürüyor; mesele orada değil. Mesele her seferinde sıfırdan başlamak: hangi ürünün görseli lazımdı, marka rengi neydi, geçen hafta hangi açıyı kullanmıştık. Tek tek, günübirlik isteklerle ilerleyen bir ekip aslında her gün aynı kararları yeniden veriyor — ve haftaya yayılan asıl zaman kaybı bu." },
+        { "type": "paragraph", "text": "Tek bir görsel üretmek LUVI Creator'da birkaç dakika sürüyor; ama ekip her seferinde \"hangi ürün\", \"hangi marka rengi\", \"geçen hafta hangi açı\" sorularını yeniden cevapladığında, sekiz görsellik bir haftalık set kolayca 6-8 saate yayılıyor. Üretimin kendisi değil, aynı kararı tekrar tekrar vermek zamanı yiyor. Rutini kurmak, bu tekrar eden kararları haftada bir kez verip geri kalan günlerde sadece uygulamak demek." },
+        { "type": "paragraph", "text": "Üç ürünlü küçük bir markada bile \"bu ürünün rengi hangi tonda, geçen ay hangi fontu kullanmıştık\" gibi sorular haftada kolayca on kez tekrar ediyor. Cevabı bir kere yazıp TEAMS kütüphanesine koymak, aynı cevabı on kez yeniden hatırlamaktan çok daha ucuza geliyor — ve asıl tasarruf tam olarak burada oluşuyor, üretim hızında değil." },
+        { "type": "heading", "text": "Haftalık rutinin dört adımı" },
+        { "type": "paragraph", "text": "Gerçekte işleyen rutin dört adımdan oluşuyor ve her biri platformda zaten var olan bir karşılığa oturuyor:" },
+        { "type": "list", "items": [
+          "Pazartesi sabahı 20 dakika: haftanın içerik takvimini çıkar — kaç görsel, kaç kısa video, hangi ürün veya konu.",
+          "Marka varlıklarını bir kere TEAMS kütüphanesine koy: logo, ürün referans görselleri, önceden onaylanmış stil örnekleri — her seferinde yeniden anlatmak yerine doğrudan projeden çek.",
+          "LuviBot'a haftanın listesini ver, önerdiği model ve prompt taslağını aynı oturumda toplu üretime çevir — tek tek sohbet yerine tek seferlik batch iş.",
+          "Çıktıları aynı gün hızlıca gözden geçir, markayla uyuşmayan detayı inpainting ile düzelt, geri kalanını zamanlanmış paylaşım için ayır."
+        ] },
+        { "type": "paragraph", "text": "İkinci ve üçüncü adım asıl zaman kazandıran kısım: marka varlıkları bir kere TEAMS projesine girince, yeni her talepte onları yeniden anlatmak gerekmiyor. Workflow node ile de üretilen bir görseli ayrı bir oturum açmadan doğrudan kısa videoya zincirleyebiliyorsun — bu da haftalık sete video eklerken ekstra bir adım yaratmıyor." },
+        { "type": "paragraph", "text": "Eski düzende aynı sekiz görsel haftada dört ayrı güne, dört ayrı oturuma yayılıyordu ve her oturumun başında 10-15 dakika \"nerede kalmıştık, hangi referansı kullanmıştık\" diye geçiyordu. Tek oturumluk batch yaklaşımı bu başlangıç maliyetini haftada dört kereden bir kereye indiriyor — asıl kazanılan zaman da burada ortaya çıkıyor." },
+        { "type": "heading", "text": "Gerçek bir hafta: küçük bir e-ticaret markasının sosyal medya çıktısı" },
+        { "type": "paragraph", "text": "Örneği somutlaştıralım. Üç kişilik bir ekip haftada beş sosyal medya paylaşımı ve bir kısa ürün videosu hedefliyor. Pazartesi sabahı liste netleşiyor: iki yeni ürünün lifestyle görseli, üç üründe farklı renk varyantı, bir de 8 saniyelik tanıtım klibi." },
+        { "type": "paragraph", "text": "TEAMS kütüphanesinde geçen ayın onaylı stil örnekleri zaten duruyor; yeni ürünlerin referans fotoğrafları yükleniyor. LuviBot'a \"bu ürün için lifestyle sahne, geçen ayki ışık ve kompozisyonla tutarlı olsun\" talimatı veriliyor, model önerisi ve prompt taslağını çıkarıyor. Sekiz görsel ve bir video için batch üretim tek oturumda, yaklaşık 20 dakika içinde kuyruğa giriyor." },
+        { "type": "paragraph", "text": "İlk turda bir üründe etiket yazısı bulanık çıkıyor — bütün görseli atmak yerine sadece etiket bölgesi inpainting ile yeniden üretiliyor, sahnenin geri kalanı aynen kalıyor. Video tarafında ilk klip biraz uzun kaçıyor; beş-sekiz saniyelik plan mantığına göre kısaltılıp tekrar üretiliyor. Salı öğleden sonra bütün set onaylanmış durumda, geri kalan üç gün sadece zamanlanmış paylaşım ve yorum takibi." },
+        { "type": "paragraph", "text": "Toplam aktif çalışma süresi: pazartesi 20 dakika planlama, yaklaşık bir buçuk saat üretim ve düzeltme, on-on beş dakika zamanlama. Geri kalan hafta boyunca ekip başka işe dönüyor — içerik zaten hazır, sırada bekliyor." },
+        { "type": "paragraph", "text": "İkinci haftada süre daha da kısalıyor: referans görseller ve onaylı stil örnekleri kütüphanede zaten hazır olduğu için LuviBot'a verilen talimat tek cümleye iniyor, planlama 10 dakikaya, üretim ve düzeltme bir saate yaklaşıyor. Rutin oturdukça ekibin kazandığı asıl şey, her hafta aynı kaliteyi daha az efor ile tekrar edebilmek." },
+        { "type": "heading", "text": "Dürüst sınırlar ve maliyet" },
+        { "type": "paragraph", "text": "Bu rutin hazırlığı hızlandırıyor, markanın sesini değil. Başlık ve altyazı metnini, tonu ve paylaşım zamanlamasını hâlâ bir insan belirliyor — görsel ne kadar iyi çıkarsa çıksın, \"bugün bunu paylaşmalı mıyız\" kararı modele bırakılacak bir karar değil. Görsellerde elde parmak sayısı veya küçük yazıların okunaksızlığı gibi klasik hatalar hâlâ çıkabiliyor; bu yüzden gözden geçirme adımı atlanmıyor, sadece kısaltılıyor." },
+        { "type": "paragraph", "text": "Maliyet tarafında kesin bir rakam vermek yanıltıcı olur çünkü kredi tüketimi modele, çözünürlüğe ve video uzunluğuna göre değişiyor; ama haftalık sekiz görsel + bir kısa video setinin genel aralığı, aynı seti klasik bir prodüksiyonla çektirmenin çok altında kalıyor. Kredi wallet'ının süresi dolmadığı için o hafta kullanılmayan kredi de bir sonraki haftaya taşınıyor." },
+        { "type": "paragraph", "text": "Ayrıca her görsel tek başına çok iyi çıksa bile, haftalar arasında görsel dilin kaymaması için referans görselleri ve stil notlarını kütüphanede güncel tutmak gerekiyor; bu küçük bakım, rutinin ikinci ayda da ilk hafta kadar hızlı çalışmasını sağlayan şey." },
+        { "type": "paragraph", "text": "Modeller zaman içinde güncellendiğinde çıktının tonunda küçük kaymalar olabiliyor — geçen ay tutarlı duran bir ışık veya renk, güncelleme sonrası ilk birkaç denemede biraz farklı gelebiliyor. Bu yüzden bir güncellemeden sonraki ilk haftalık seti, her zamankinden biraz daha dikkatli gözden geçirmek makul bir alışkanlık." },
+        { "type": "paragraph", "text": "Küçük bir pratik ipucu: bir haftanın işe yarayan promptunu ve model seçimini atmak yerine not olarak sakla. Bir sonraki ay aynı ürün ailesi için tekrar üretim gerektiğinde, sıfırdan yazmak yerine o notu güncelleyip devam etmek, rutini her seferinde biraz daha hızlandıran küçük bir alışkanlık oluyor." },
+        { "type": "stats", "items": [
+          { "label": "Haftalık aktif çalışma süresi", "value": "6-8 saatten yaklaşık 2 saate" },
+          { "label": "Örnek haftalık set", "value": "8 görsel + 1 kısa video" },
+          { "label": "Kullanılmayan kredi", "value": "süresi dolmadan sonraki haftaya taşınır" }
+        ] },
+        { "type": "heading", "text": "Sık Sorulan Sorular" },
+        { "type": "subheading", "text": "Bu rutin tek kişilik bir freelancer için de işe yarar mı?" },
+        { "type": "paragraph", "text": "Evet, hatta tek kişi için daha kritik — ekip olmadığında planlama adımını atlamak çok kolay, oysa pazartesi 20 dakikalık netleştirme tam olarak o kişinin haftasını kurtaran adım." },
+        { "type": "subheading", "text": "Haftalık içerik takvimini nereye yazmalıyım?" },
+        { "type": "paragraph", "text": "Platform bağımsız, basit bir liste yeterli; önemli olan listenin TEAMS'teki proje ve kütüphaneyle eşleşmesi — böylece LuviBot'a verirken her şeyi baştan anlatmıyorsun." },
+        { "type": "subheading", "text": "Her hafta aynı rutini mi tekrar etmek gerekiyor, yoksa zamanla kısalır mı?" },
+        { "type": "paragraph", "text": "İlk birkaç hafta rutini oturtmak biraz daha uzun sürer; stil örnekleri ve referanslar kütüphanede birikince LuviBot'a verilen talimat kısalır ve toplam süre gerçekten iki saate yaklaşır." },
+        { "type": "subheading", "text": "Video için de aynı batch mantığı çalışıyor mu?" },
+        { "type": "paragraph", "text": "Evet; tek fark video üretiminin görsele göre daha uzun sürmesi. Haftalık sette video sayısını az tutup (bir-iki kısa klip) görseli çoğunlukta tutmak, toplam süreyi öngörülebilir kılıyor." },
+        { "type": "subheading", "text": "Bu rutin büyük ekipler için de anlamlı mı, yoksa sadece küçük takımlara mı uyuyor?" },
+        { "type": "paragraph", "text": "Büyüdükçe TEAMS'teki rol ayrımı devreye giriyor — biri planlıyor, biri üretiyor, biri onaylıyor — ama dört adımın mantığı aynı kalıyor; değişen sadece kimin hangi adımı yürüttüğü." },
+        { "type": "paragraph", "text": "Sosyal medya içeriğin her hafta son ana kalıyorsa, bir sonraki haftanı bu dört adımla kurup LUVI Creator'da bugün deneyebilirsin — kendi ürün veya marka referanslarınla ilk haftalık seti çıkar, hesabını aç." }
+      ]
+    },
+    "en": {
+      "title": "The Weekly Routine That Cuts Social Media Content Down to Two Hours",
+      "excerpt": "You don't have to scramble for social media content every week — a four-step routine turns the weekly set into about two hours.",
+      "content": [
+        { "type": "paragraph", "text": "The image meant to go up Monday morning is still sitting on the \"we'll get to it\" list on Friday night, someone rushes out three images on Saturday, and it goes live half-cropped on Sunday evening. This happens to three-person teams and to solo freelancers alike — social media content rarely gets delayed because it couldn't be produced; it gets delayed because it was never planned until the last minute." },
+        { "type": "heading", "text": "The problem isn't speed, it's structure" },
+        { "type": "paragraph", "text": "Generating an image with AI takes minutes now; that's not where the problem lives. The problem is starting from zero every time: which product needed an image, what was the brand color, which angle did we use last week. A team that moves request by request, day by day, is actually re-answering the same questions every single day — and that's what turns into the real time loss spread across the week." },
+        { "type": "paragraph", "text": "Generating a single image on LUVI Creator takes a few minutes; but when the team re-answers \"which product,\" \"which brand color,\" \"which angle last week\" every time, a set of eight images for the week easily stretches into 6-8 hours. It's not the generation itself eating the time — it's answering the same decision over and over. Building a routine means making those repeated decisions once a week and simply executing them the rest of the days." },
+        { "type": "paragraph", "text": "Even for a small brand with just three products, questions like \"what shade is this product's color, which font did we use last month\" can easily come up ten times in a week. Writing the answer down once in the TEAMS library costs far less than re-remembering it ten times — and that's exactly where the real savings come from, not from faster generation." },
+        { "type": "heading", "text": "The four steps of the weekly routine" },
+        { "type": "paragraph", "text": "The routine that actually works in practice has four steps, and each one maps to something that already exists on the platform:" },
+        { "type": "list", "items": [
+          "20 minutes on Monday morning: lay out the week's content calendar — how many images, how many short videos, which product or topic.",
+          "Put brand assets into the TEAMS library once: logo, product reference images, previously approved style examples — pull them straight from the project instead of re-explaining them every time.",
+          "Hand LuviBot the week's list, turn its suggested model and prompt draft into a batch generation in the same session — one bulk job instead of chat back-and-forth.",
+          "Review the outputs the same day, fix anything off-brand with inpainting, and set the rest aside for scheduled posting."
+        ] },
+        { "type": "paragraph", "text": "The second and third steps are what actually save time: once brand assets are in a TEAMS project, you don't have to re-explain them on every new request. With a workflow node you can also chain a generated image straight into a short video without opening a separate session — so adding video to the weekly set doesn't create an extra step." },
+        { "type": "paragraph", "text": "Under the old setup, the same eight images were spread across four separate days and four separate sessions, and each session started with 10-15 minutes of \"where were we, which reference did we use.\" A single batch session collapses that startup cost from four times a week down to once — and that's where most of the real time savings actually come from." },
+        { "type": "heading", "text": "A real week: a small e-commerce brand's social media output" },
+        { "type": "paragraph", "text": "Let's make this concrete. A three-person team is aiming for five social posts and one short product video per week. Monday morning the list is set: lifestyle images for two new products, color-variant shots for three existing products, and one 8-second promo clip." },
+        { "type": "paragraph", "text": "Last month's approved style examples are already sitting in the TEAMS library; reference photos for the new products get uploaded. LuviBot gets the instruction \"a lifestyle scene for this product, consistent with last month's lighting and composition,\" and returns a model suggestion and a prompt draft. Eight images and one video go into a single batch generation session, queued within about 20 minutes." },
+        { "type": "paragraph", "text": "On the first pass, one product's label text comes out blurry — instead of discarding the whole image, just the label area gets regenerated with inpainting while the rest of the scene stays untouched. On the video side, the first clip runs a bit long; it gets trimmed and regenerated following the five-to-eight-second clip logic. By Tuesday afternoon the whole set is approved, and the remaining three days are just scheduled posting and comment follow-up." },
+        { "type": "paragraph", "text": "Total active work time: 20 minutes of planning on Monday, roughly an hour and a half of generation and fixes, and 10-15 minutes of scheduling. For the rest of the week the team moves on to other work — the content is already done and queued." },
+        { "type": "paragraph", "text": "In week two the time drops further: with reference images and approved style examples already sitting in the library, the instruction given to LuviBot shrinks to a single sentence, planning drops to 10 minutes, and generation plus fixes gets close to an hour. The real payoff of the routine settling in is repeating the same quality every week with less effort each time." },
+        { "type": "heading", "text": "Honest limits and cost" },
+        { "type": "paragraph", "text": "This routine speeds up preparation, not the brand's voice. A human still decides the caption and subtitle text, the tone, and the timing of a post — no matter how good the image comes out, \"should we post this today\" isn't a decision to hand to a model. Classic mistakes — the wrong finger count on a hand, small text that doesn't read cleanly — can still show up, which is why the review step never gets skipped, only shortened." },
+        { "type": "paragraph", "text": "Giving an exact figure for cost would be misleading, since credit consumption depends on the model, resolution, and video length; but the general range for a weekly set of eight images plus one short video stays well below having the same set shot through traditional production. And because the credit wallet doesn't expire, whatever's left unused that week simply carries over to the next." },
+        { "type": "paragraph", "text": "There's also a small maintenance cost: even when each image looks great on its own, keeping reference images and style notes current in the library is what keeps the visual language from drifting week to week — and that small upkeep is what makes the routine run just as fast in month two as it did in week one." },
+        { "type": "paragraph", "text": "Models change over time, and a tone that was consistent last month can come out slightly different in the first few outputs right after an update — a light or a color that held steady before might shift a touch. That's a reasonable habit to build in: review the first weekly set after any model update a little more carefully than usual." },
+        { "type": "stats", "items": [
+          { "label": "Weekly active work time", "value": "from 6-8 hours down to about 2 hours" },
+          { "label": "Example weekly set", "value": "8 images + 1 short video" },
+          { "label": "Unused credits", "value": "carry over to the next week before expiring" }
+        ] },
+        { "type": "heading", "text": "FAQ" },
+        { "type": "subheading", "text": "Does this routine work for a solo freelancer too?" },
+        { "type": "paragraph", "text": "Yes — if anything it matters more for one person, since without a team it's much easier to skip the planning step entirely, and the 20-minute Monday check-in is exactly what saves that person's week." },
+        { "type": "subheading", "text": "Where should I write the weekly content calendar?" },
+        { "type": "paragraph", "text": "It's platform-independent — a simple list is enough. What matters is that the list maps onto the project and library in TEAMS, so you're not re-explaining everything from scratch when you hand it to LuviBot." },
+        { "type": "subheading", "text": "Do I have to repeat the exact same routine every week, or does it get shorter over time?" },
+        { "type": "paragraph", "text": "The first few weeks take a bit longer to settle into the routine; once style examples and references build up in the library, the instructions you give LuviBot get shorter, and the total time really does drop toward two hours." },
+        { "type": "subheading", "text": "Does the same batch logic work for video too?" },
+        { "type": "paragraph", "text": "Yes — the only difference is that video generation takes longer than images. Keeping the weekly set's video count low (one or two short clips) while images make up the bulk keeps the total time predictable." },
+        { "type": "subheading", "text": "Does this routine still make sense for a larger team, or is it only for small ones?" },
+        { "type": "paragraph", "text": "As a team grows, role separation in TEAMS takes over — one person plans, one generates, one approves — but the logic of the four steps stays the same; what changes is just who runs which step." },
+        { "type": "paragraph", "text": "If social media content keeps slipping to the last minute every week, you can set up next week with these four steps and try it on LUVI Creator today — open an account and put together your first weekly set with your own product or brand references." }
+      ]
+    }
   }
 ]
