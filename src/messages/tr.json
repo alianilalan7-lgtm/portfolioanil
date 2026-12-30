@@ -387,15 +387,15 @@
       "impact": "Online randevu dönüşümünü artırır ve manuel iletişim yükünü azaltır."
     },
     "hushu": {
-      "description": "Reklamsız, bilinçli olarak sade bir mobil Kur'an uygulaması — huzur ve derinlik vadeder: meali oku ve dinle, vahiy yolculuğuna çık, Allah'ın isimlerini dört dilde keşfet.",
-      "longDescription": "Hushu, indekslemek yerine anlamak ve derinlik üzerine kurulu bir mobil Kur'an deneyimidir. Sessiz ve reklamsız bir arayüzü her ayet için bir 'sesli meal' ile birleştirir; kronolojik bir vahiy yolculuğu, 99 ismin derinlikleri, bir tefekkür kitaplığı ve bir ezber ekranı sunar — tümü Türkçe, İngilizce, Almanca ve İspanyolca olarak.",
-      "overview": "Hushu, insanların mobilde Kur'an'la kurduğu ilişkiyi yeniden tasarlıyor. Çoğu uygulama gezinme ve tilavet için optimize edilmişken; Hushu anlam, derinlik ve huzur için optimize edilmiştir. Arayüz bilinçli olarak sade ve tamamen reklamsızdır. Her gün, seçtiğin üç hisse göre ayetler önerir; her ayet 'sesli meal' olarak tamamen seslendirilmiş şekilde dinlenebilir; özel bölümler vahiy yolculuğuna sırayla çıkmanı, 99 ismin derinliklerini keşfetmeni, seçili bir kitaplıkla tefekkür etmeni ve ezber yapmanı sağlar — dört dilde: Türkçe, İngilizce, Almanca ve İspanyolca.",
+      "description": "Reklamsız ve sade bir Kur'an-ı Kerim uygulaması: Arapça tilavet, beş dilde sesli meal, namaz vakitleri ve kıble. iPhone ve Android'de.",
+      "longDescription": "Hushu, Kur'an-ı Kerim'i anlayarak okumak ve dinlemek için geliştirdiğimiz bir mobil uygulama. Reklam yok, okumak herkese ücretsiz. Arapça tilaveti, beş dilde sesli meali, vahiy yolculuğunu, 99 ismi ve tefekkür kitaplığını sakin bir arayüzde bir araya getiriyor. App Store ve Google Play'de, sekiz dilde kullanılabiliyor.",
+      "overview": "Hushu'nun çıkış noktası şu soruydu: Arapça bilmeyen biri Kur'an-ı Kerim'i günlük hayatında nasıl anlayarak dinler? Sesli meal bunun için var: yolda, evde ya da uyumadan önce meali kendi dilinde dinleyebiliyorsun (Türkçe, İngilizce, Almanca, İspanyolca, Fransızca). Seçtiğin hisse göre her gün tek bir ayet açılıyor. Okuma, tilavet, namaz vakitleri ve kıble de aynı sakin arayüzün içinde.",
       "problem": "Çoğu Kur'an uygulaması dağınık, reklam dolu ve metni anlaşılacak değil gezilecek/okunacak bir şey gibi ele alır. Derinlik isteyen okuyucu — anlam, iniş bağlamı, Allah'ın isimleri, tefekkür ve ezber için sakin bir alan — birkaç gürültülü aracı bir araya getirmek zorunda kalır; Türkçe, İngilizce, Almanca ve İspanyolca konuşanlara anlamı sesli sunan neredeyse hiçbir şey yoktur.",
-      "solution": "Hushu derinliği tek bir sessiz, reklamsız uygulamada toplar. 'Sesli meal' her ayeti seslendirir; kronolojik 'Vahiy Yolculuğu' her bölümün neden indiğini bağlamıyla ekler; 99 isim aranabilir bir derinliğe açılır; tefekkür kitaplığı ve ezber ekranı pratiği destekler — ve özel bir ses üretim hattı dört dilde (TR, EN, DE, ES) tutarlı seslendirme sunar; sade bir freemium modelle.",
+      "solution": "Hushu bunları tek bir reklamsız uygulamada topluyor. Sesli meal 114 sûreyi beş dilde dinletiyor, vahiy yolculuğu sûreleri iniş sırasına göre bağlamıyla anlatıyor, 99 isim kendi tefekkür sayfalarına açılıyor. Kur'an-ı Kerim'i okumak ücretsiz; isteğe bağlı premium, sesli mealin tamamını açıyor ve uygulamanın reklamsız kalmasını destekliyor.",
       "features": {
         "voicedMeal": {
           "title": "Sesli Meal",
-          "description": "Her ayetin tamamen seslendirilmiş meali — sakin, doğal bir sesle; Türkçe, İngilizce, Almanca ve İspanyolca."
+          "description": "114 sûrenin meali, sakin bir sesle: Türkçe, İngilizce, Almanca, İspanyolca ve Fransızca."
         },
         "vahiy": {
           "title": "Vahiy Yolculuğu",
@@ -410,7 +410,7 @@
           "description": "Seçili bir tefekkür kitaplığı ve özel bir ezber ekranı — sakin, odaklı ve tamamen reklamsız."
         }
       },
-      "impact": "Kur'an'ı kaydırılan bir şey olmaktan çıkarıp üzerinde durulan bir şeye dönüştürür; anlamı, bağlamı ve derinliği dört dilde erişilebilir, sakin ve reklamsız kılar."
+      "impact": "Hushu bugün App Store'da ve Google Play'de yayında; arayüzü sekiz dilde, sesli meali beş dilde."
     },
     "orni": {
       "description": "0–6 yaş erken çocukluk eğitim ekosistemi: anaokulları, eğitmenler ve ebeveynleri tek platformda buluşturuyor.",

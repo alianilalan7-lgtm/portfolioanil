@@ -387,15 +387,15 @@
       "impact": "Improves online booking conversion and reduces manual booking communication."
     },
     "hushu": {
-      "description": "An ad-free, deliberately minimal Quran app that promises calm and depth — read and listen to the meaning, travel through revelation, and explore the names of God in four languages.",
-      "longDescription": "Hushu is a mobile Quran experience built around understanding and depth rather than indexing. It pairs a deliberately quiet, ad-free interface with a voiced meaning (sesli meal) for every verse, a chronological journey through revelation, contemplative explorations of the 99 names, a reflection library, and a memorization screen — all available in Turkish, English, German, and Spanish.",
-      "overview": "Hushu reframes how people engage with the Quran on mobile. Most apps optimize for navigation and recitation; Hushu optimizes for meaning, depth, and presence. The interface is intentionally minimal and completely ad-free. Each day it offers verses matched to three feelings you choose, every verse can be heard as a fully narrated meaning (sesli meal), and dedicated modules let you travel through revelation in order, explore the depths of the 99 names, reflect through a curated library, and memorize — all in four languages: Turkish, English, German, and Spanish.",
+      "description": "A calm, ad-free Quran app: Arabic recitation, audio translation in five languages, prayer times and qibla. On iPhone and Android.",
+      "longDescription": "Hushu is a mobile app we built for reading and listening to the Quran with understanding. There are no ads, and reading is free for everyone. It brings Arabic recitation, audio translation in five languages, a journey through revelation, the 99 names and a reflection library into one quiet interface. It is available in eight languages on the App Store and Google Play.",
+      "overview": "Hushu started with a question: how can someone who doesn't know Arabic listen to the Quran and understand it in everyday life? That is what the audio translation is for. You can hear the meaning in your own language (English, Turkish, German, Spanish or French) on the road, at home or before sleep. Choose how you feel, and the app opens a single verse for the day. Reading, recitation, prayer times and qibla live in the same calm interface.",
       "problem": "Most Quran apps are cluttered, ad-filled, and treat the text as something to navigate and recite rather than understand. Readers who want depth — the meaning, the context of revelation, the names of God, a calm space to reflect and memorize — are left stitching together several noisy tools, and almost nothing serves Turkish, English, German, and Spanish speakers with the meaning spoken aloud.",
-      "solution": "Hushu brings depth into one quiet, ad-free app. A voiced meaning (sesli meal) narrates every verse; a chronological 'Revelation Journey' adds the context of why each passage came down; the 99 names open into searchable depth; a reflection library and a memorization screen support practice — and a custom audio pipeline delivers consistent narration across four languages (TR, EN, DE, ES) under a clean freemium model.",
+      "solution": "Hushu brings this into one ad-free app. The audio translation covers all 114 surahs in five languages, the revelation journey presents the surahs in the order they came down, with context, and each of the 99 names opens into its own page for reflection. Reading the Quran is free; an optional premium plan unlocks the full audio translation and helps keep the app ad-free.",
       "features": {
         "voicedMeal": {
           "title": "Voiced Meaning (Sesli Meal)",
-          "description": "A fully narrated translation of every verse in a natural, calm voice — available in Turkish, English, German, and Spanish."
+          "description": "The meaning of all 114 surahs in a calm voice: English, Turkish, German, Spanish and French."
         },
         "vahiy": {
           "title": "Revelation Journey",
@@ -410,7 +410,7 @@
           "description": "A curated reflection library and a dedicated memorization screen — calm, focused, and entirely ad-free."
         }
       },
-      "impact": "Turns the Quran from something to scroll into something to sit with — making meaning, context, and depth accessible, calm, and ad-free in four languages."
+      "impact": "Hushu is live on the App Store and Google Play, with an interface in eight languages and audio translation in five."
     },
     "orni": {
       "description": "Early childhood education ecosystem connecting kindergartens, instructors, and parents in one platform.",
