@@ -7762,5 +7762,134 @@
         { "type": "paragraph", "text": "If you have one reference image and a job you need to repeat over and over — a product, a mascot, a cast of social media characters — try it on LUVI Creator today: open an account, upload your reference, describe the job to LuviBot, and see your first consistent batch within minutes: https://www.luvicreator.com" }
       ]
     }
+  },
+  {
+    "slug": "how-to-write-a-good-ai-prompt-why-results-vary",
+    "publishedAt": "2027-01-01",
+    "readTime": "8 min",
+    "category": "AI",
+    "tags": ["Yapay Zeka", "Prompt Mühendisliği", "LLM", "Üretken Yapay Zeka"],
+    "status": "published",
+    "relatedLinks": [
+      { "label": "LLM'ler perde arkasında nasıl çalışıyor: token, context window, halüsinasyon", "href": "/blog/how-llms-actually-work-tokens-context-hallucinations" },
+      { "label": "Fine-tuning mi RAG mi prompt mü: üç yolun karşılaştırması", "href": "/blog/fine-tuning-vs-rag-vs-prompting-explained" },
+      { "label": "Kendi projen için konuşalım", "href": "/contact" }
+    ],
+    "tr": {
+      "title": "“Prompt” Yazmanın Mantığı: Aynı Yapay Zeka Modelinden Neden Bu Kadar Farklı Sonuçlar Çıkıyor?",
+      "excerpt": "Aynı modele aynı soruyu sorup çok farklı cevaplar mı alıyorsun? Prompt yazmanın mantığını öğrenince nedenini ve çözümünü görürsün.",
+      "content": [
+        { "type": "paragraph", "text": "İki kişi aynı yapay zeka modeline neredeyse aynı soruyu sorar. Biri “bana bir pazarlama maili yaz” der ve genel geçer, kullanılamayacak kadar yavan bir taslak alır. Diğeri kime, ne için, hangi tonda, hangi uzunlukta ve hangi örnek cümleyle yazılacağını belirtir, ve neredeyse olduğu gibi gönderebileceği bir mail alır. İkisi de aynı modeli, aynı hesabı, aynı günü kullanıyor. Fark modelde değil, prompt'ta. Prompt yazmanın mantığı dediğimiz şey tam olarak bu: aynı yapay zekadan neden bazen harika, bazen işe yaramaz bir cevap aldığınızın mühendisliği." },
+        { "type": "heading", "text": "Model Neden Aynı Soruya Bu Kadar Farklı Cevaplar Veriyor?" },
+        { "type": "paragraph", "text": "Bir dil modeli, elindeki girdiye (prompt'a) bakıp istatistiksel olarak en olası devamı üretir. Girdi belirsizse, model bu belirsizliği kendi başına, eğitim verisinde en sık gördüğü “ortalama” kalıpla doldurur. “Bana bir pazarlama maili yaz” dediğinizde model sizin aklınızdaki ürünü, hedef kitleyi, tonu bilmiyor; bu yüzden herkese uyan ve kimseye tam oturmayan bir şablon üretir. Prompt'a “B2B SaaS ürünü, teknik olmayan bir finans müdürüne, gündelik ama saygılı bir tonda, üç paragraf” bilgisini eklediğinizde, model artık tahmin etmek zorunda kalmaz; olası devamların sayısı daralır ve çıktı sizin istediğinize çok daha yakın bir noktaya oturur. Yani “iyi prompt” demek aslında modelin tahmin etmesi gereken boşluk sayısını azaltmak demek." },
+        { "type": "heading", "text": "İyi Bir Prompt'un Beş Bileşeni" },
+        { "type": "paragraph", "text": "Pratikte işe yarayan bir prompt genelde şu beş şeyi, hepsini birden olmasa da çoğunu, içerir:" },
+        { "type": "list", "items": [
+          "Rol: Modele hangi perspektiften cevap vereceğini söyleyin (örnek: “deneyimli bir finans danışmanı gibi cevap ver”).",
+          "Bağlam: Modelin bilmesi gereken veriyi, sınırı ya da arka planı verin (örnek: geçmiş mail, ürün açıklaması, hedef kitle bilgisi).",
+          "Net görev: Ne istediğinizi tek, açık bir cümleyle söyleyin; “yardım et” gibi genel ifadeler yerine “şu üç noktayı ele alan bir taslak yaz” deyin.",
+          "Format ve uzunluk: Çıktının nasıl görünmesini istediğinizi belirtin: madde işaretli mi, üç paragraf mı, tablo mu.",
+          "Örnek (few-shot): Mümkünse istediğiniz sonuca benzer bir örnek gösterin; model “böyle bir şey” yerine “tam olarak bu tarzda” üretir."
+        ] },
+        { "type": "paragraph", "text": "Bu beş bileşenin hepsini bir arada kullanmanız gerekmez; çoğu günlük iş için rol, bağlam ve net görev tanımı tek başına büyük bir fark yaratır, format ve örnek ise özellikle tekrarlayan ya da stil açısından hassas işlerde devreye girer. Önemli olan, eksik bıraktığınız her bileşenin modele bir tahmin alanı bırakması; ne kadar az tahmin alanı bırakırsanız, çıktı o kadar öngörülebilir olur." },
+        { "type": "heading", "text": "Üç Teknik: Rol Verme, Adım Adım Düşündürme, Kısıt Koyma" },
+        { "type": "paragraph", "text": "Beş bileşenin üstüne, üç basit teknik prompt kalitesini belirgin şekilde yükseltir." },
+        { "type": "paragraph", "text": "Rol verme (persona), modele hangi bakış açısından cevap vereceğini söylemektir. “Bir yazılım mimarisi rehberi yaz” yerine “on yıllık deneyimli bir backend mimarı gibi, junior bir geliştiriciye anlatır gibi yaz” dediğinizde, model kelime seçimini, detay seviyesini ve hangi konulara ağırlık vereceğini o role göre ayarlar. Rol, modelin eğitim verisinde o role ait binlerce örneğe karşılık gelen bir “bölgeyi” tetikler." },
+        { "type": "paragraph", "text": "Adım adım düşündürme (chain-of-thought), özellikle çok adımlı, mantık gerektiren işlerde (“şu verideki aykırı değerleri bul ve nedenini açıkla” gibi) modele sonucu doğrudan vermek yerine “önce adımları sırayla göster, sonra sonuca var” demektir. Bu, modelin ara adımları atlayıp rastgele bir sonuca zıplamasını engeller; özellikle sayısal hesap, çok koşullu karar ya da hata ayıklama gibi işlerde cevabın doğruluğunu gözle görülür şekilde artırır." },
+        { "type": "paragraph", "text": "Kısıt koyma (negatif talimat dahil), modele ne yapmaması gerektiğini de söylemektir: “teknik jargon kullanma”, “200 kelimeyi geçme”, “fiyat önerme, sadece seçenekleri karşılaştır” gibi. Çoğu kullanıcı sadece ne istediğini söyler, neyi istemediğini hiç söylemez; oysa modelin varsayılan eğilimi (uzun yazmak, her konuya değinmeye çalışmak, aşırı temkinli dil kullanmak) çoğu zaman tam da kısıtlamanız gereken şeydir." },
+        { "type": "paragraph", "text": "Bu üç teknik birlikte kullanıldığında, beş bileşenin üstüne binip çıktının hem tonunu hem doğruluğunu hem de uzunluğunu kontrol altına alır." },
+        { "type": "heading", "text": "Gerçek Bir Örnek: Kötü Prompt'tan İyi Prompt'a" },
+        { "type": "paragraph", "text": "Bir e-ticaret işletmesinde müşteri şikayet maillerine yanıt taslağı hazırlamak istediğinizi düşünün. Kötü prompt şu şekildedir: “Bu şikayete bir cevap yaz.” Model muhtemelen genel bir özür, genel bir “ilginiz için teşekkürler” ve hiçbir somut çözüm içermeyen üç cümlelik bir metin üretir, çünkü elinde ürün, sipariş durumu, şirket politikası gibi hiçbir bağlam yok." },
+        { "type": "paragraph", "text": "İyi prompt ise şöyle kurulur: müşteri mailinin tam metnini verirsiniz, şirketin iade politikasını (örneğin “hasarlı üründe ücretsiz iade, 14 gün içinde”) eklersiniz, tonu belirtirsiniz (“samimi ama profesyonel, özür dileyici değil çözüm odaklı”) ve format istersiniz (“üç kısa paragraf, sonunda somut bir sonraki adım”). Çıktı ilk denemede tam oturmayabilir; o noktada modele “ikinci paragrafı kısalt, sonraki adımı daha net yap” gibi nokta atışı bir düzeltme vererek ikinci bir tur yaptırırsınız. İki-üç turdan sonra gönderilebilir bir taslağa ulaşırsınız; bu, sıfırdan genel bir promptla beş-altı tur denemekten çok daha hızlıdır." },
+        { "type": "paragraph", "text": "İlk taslak geldikten sonra “ikinci paragrafı kısalt, sonraki adımı daha somut bir tarihle ver, ve müşteri adını kullanma çünkü bu bir şablon” gibi tek bir düzeltme cümlesiyle ikinci turu başlatırsınız. Model, önceki çıktısını ve yeni talimatı birlikte görür, sadece istenen kısmı değiştirir. Üçüncü turda genellikle küçük bir ton ayarı (örnek: “son cümleyi daha az resmi yap”) yeterli olur ve taslak gönderilebilir hale gelir. Bu üç tur, baştan “mükemmel” bir prompt yazmaya çalışıp beş-altı kez sıfırdan denemekten, hem süre hem sonuç kalitesi açısından daha verimlidir." },
+        { "type": "heading", "text": "Karmaşık İşi Tek Adımda İstemek Yerine Bölmek" },
+        { "type": "paragraph", "text": "“Bana bir pazarlama stratejisi hazırla” gibi tek, devasa bir istek yerine, işi parçalara bölüp sırayla ilerletmek genelde daha tutarlı sonuç verir: önce hedef kitleyi tarif etmesini isteyin, sonra o tarife göre üç mesaj teması üretmesini isteyin, sonra bu temalardan birini seçip tam metni yazmasını isteyin. Her adımda modelin ürettiği çıktıyı bir sonraki adımın bağlamı olarak kullanırsınız. Bu, tek seferde her şeyi isteyip modelin kendi başına karar vermesini beklemekten çok daha öngörülebilir bir sonuç verir, çünkü her adımda modelin tahmin etmesi gereken boşluk sayısını küçük tutmuş olursunuz." },
+        { "type": "heading", "text": "Prompt Yazarken En Sık Yapılan Hatalar" },
+        { "type": "list", "items": [
+          "Çok genel istemek: “bir şeyler yaz” modelin her yöne gidebileceği bir boşluk bırakır.",
+          "Bağlamı hiç vermemek: model sizin bildiğiniz detayları bilmiyor; söylemediğiniz hiçbir şeyi “tahmin” etmesini beklemek hayal kırıklığı yaratır.",
+          "Tek seferde mükemmel sonuç beklemek: prompt yazmak bir kerede biten bir iş değil, kısa düzeltme turlarıyla ilerleyen bir süreçtir.",
+          "Format istememek: çıktının nasıl görüneceğini söylemezseniz model kendi varsayılan tarzını kullanır, bu her zaman işinize uymaz.",
+          "Çok uzun ve dağınık tek bir prompt'a her şeyi sıkıştırmak: karmaşık bir işi tek adımda istemek yerine, büyük işi küçük adımlara bölüp sırayla vermek genelde daha tutarlı sonuç verir."
+        ] },
+        { "type": "paragraph", "text": "Deneyimli kullanıcıların gözlemine göre kabaca şu fark ortaya çıkıyor; bunlar kesin bir ölçüm değil, genel bir eğilim:" },
+        { "type": "stats", "items": [
+          { "label": "Belirsiz, tek cümlelik promptla kullanılabilir sonuca ulaşma", "value": "genellikle 4-6 deneme/düzeltme turu" },
+          { "label": "Rol, bağlam, format ve kısıt içeren yapılandırılmış prompt", "value": "genellikle 1-2 tur" },
+          { "label": "Few-shot örnek eklendiğinde stil/format tutarlılığı", "value": "belirgin şekilde daha yüksek" }
+        ] },
+        { "type": "paragraph", "text": "Modelin hatırı sayılır ölçüde daha akıllı olması bile bu farkı ortadan kaldırmıyor; çünkü sorun modelin zekası değil, sizin ne istediğinizi ne kadar net ilettiğiniz." },
+        { "type": "heading", "text": "Sık Sorulan Sorular" },
+        { "type": "subheading", "text": "Prompt mühendisliği hâlâ gerekli mi, modeller akıllandıkça bu iş bitmeyecek mi?" },
+        { "type": "paragraph", "text": "Modeller belirsizliği tahmin etmekte giderek daha iyi oluyor, bu doğru, ama modelin aklınızdan geçeni okuması hiçbir zaman mümkün olmayacak. Ne kadar akıllı olursa olsun bir model, söylenmeyen bir bilgiyi bilemez. Prompt yazmanın mantığı, modelin yeteneğinden bağımsız olarak, ona ne söylediğinizi netleştirme işidir ve bu her zaman işe yarar." },
+        { "type": "subheading", "text": "Neden aynı prompt'u iki kez sorduğumda farklı cevap alıyorum?" },
+        { "type": "paragraph", "text": "Çoğu model, bir miktar rastgelelik (temperature) ile çalışır; bu da aynı girdiden birden fazla makul çıktı üretebileceği anlamına gelir. Bu özellik bilinçli bir tasarımdır: yaratıcı bir metinde çeşitlilik isterken, bir hesaplama ya da veri çıkarma işinde tutarlılık istersiniz. Tutarlılık kritikse, modelin rastgelelik ayarını düşürmek ya da çıktıyı bir formatla (örneğin bir şablon ya da kontrol listesiyle) sınırlamak farkı azaltır." },
+        { "type": "subheading", "text": "Few-shot, yani örnek göstermek gerçekten işe yarıyor mu?" },
+        { "type": "paragraph", "text": "Evet, genellikle tek bir talimat cümlesinden daha etkilidir, çünkü model ne istediğinizi tarif etmek yerine doğrudan görür. Özellikle stil, ton ya da format tutarlılığı önemliyse (bir marka sesi, bir rapor şablonu) bir-iki örnek vermek, uzun bir talimat paragrafından daha az kelimeyle daha iyi sonuç verir." },
+        { "type": "subheading", "text": "Bir prompt ne kadar uzun ve detaylı olmalı, kısa mı iyi yoksa uzun mu?" },
+        { "type": "paragraph", "text": "İkisi de tek başına doğru değil; doğru ölçü, işin belirsizliğine göre değişir. Basit, tek adımlı bir görevde kısa ve net bir cümle yeterlidir; modelin bilmesi gereken bağlam, format ve kısıt sayısı arttıkça prompt da doğal olarak uzar. Kural şu: gereksiz kelime eklemeyin ama modelin tahmin etmek zorunda kalacağı hiçbir önemli detayı da boş bırakmayın." },
+        { "type": "subheading", "text": "Aynı işi tekrar tekrar yapıyorsam, bir prompt şablonu oluşturmak mantıklı mı?" },
+        { "type": "paragraph", "text": "Kesinlikle evet, ve aslında bu noktaya geldiğinizde prompt yazmak artık tek seferlik bir uğraş olmaktan çıkıp küçük bir süreç haline gelir. Haftalık rapor özeti, müşteri maili taslağı, kod inceleme kontrolü gibi tekrar eden işler için rol, format ve kısıtları sabitleyip sadece değişen bölümü (veri, müşteri adı, tarih) her seferinde değiştirdiğiniz bir şablon tutmak, hem tutarlılığı artırır hem de her seferinde sıfırdan düşünme yükünü ortadan kaldırır. Bir ekip bu şablonları paylaştığında, kişiden kişiye değişen “kimin promptu daha iyi” sorunu da büyük ölçüde ortadan kalkar." },
+        { "type": "paragraph", "text": "Bu mantığı bir kere kavradığınızda, herhangi bir modelle (hangi şirketin ürünü olursa olsun) çalışırken “neden bu cevap böyle çıktı” sorusuna kendi başınıza cevap bulabilirsiniz. Bir LLM'i kendi işinize entegre ederken fine-tuning, RAG ve prompt'un hangi durumda işe yaradığını daha derin okumak isterseniz ilgili yazımıza göz atabilirsiniz; kendi projeniz için konuşmak isterseniz de her zaman buradayım." }
+      ]
+    },
+    "en": {
+      "title": "The Logic of Writing a Prompt: Why Does the Same AI Model Give You Such Different Results?",
+      "excerpt": "Getting wildly different answers from the same AI model for what feels like the same question? Here's the actual logic behind writing a good prompt.",
+      "content": [
+        { "type": "paragraph", "text": "Two people ask the same AI model almost the same question. One says “write me a marketing email” and gets back a generic, unusable draft. The other specifies who it's for, what it's about, what tone, what length, and even a sample sentence, and gets back an email they could send almost as-is. Both are using the same model, the same account, the same day. The difference isn't in the model, it's in the prompt. That's what prompt logic actually means: the engineering behind why the same AI sometimes gives you a brilliant answer and sometimes gives you something useless." },
+        { "type": "heading", "text": "Why Does the Same Model Give Such Different Answers to the Same Question?" },
+        { "type": "paragraph", "text": "A language model looks at its input (the prompt) and produces the statistically most likely continuation. When the input is ambiguous, the model fills that ambiguity on its own, with whatever “average” pattern it saw most often in training. When you say “write me a marketing email,” the model doesn't know your product, your audience, or your intended tone, so it produces a template that fits everyone and fits no one precisely. Once you add “B2B SaaS product, for a non-technical finance manager, casual but respectful tone, three paragraphs,” the model no longer has to guess; the number of plausible continuations narrows and the output lands much closer to what you actually wanted. In other words, a good prompt really just means reducing the number of blanks the model has to guess at." },
+        { "type": "heading", "text": "The Five Parts of a Good Prompt" },
+        { "type": "paragraph", "text": "A prompt that works in practice usually includes most, if not all, of these five things:" },
+        { "type": "list", "items": [
+          "Role: Tell the model which perspective to answer from (e.g. “answer like an experienced financial advisor”).",
+          "Context: Give it the data, constraints, or background it needs (e.g. the original email, a product description, audience details).",
+          "A clear task: State what you want in one explicit sentence; instead of a vague “help me with this,” say “write a draft that addresses these three points.”",
+          "Format and length: Specify what the output should look like — bullet points, three paragraphs, a table.",
+          "An example (few-shot): If possible, show an example close to what you want; the model produces “exactly this style” instead of “something like this.”"
+        ] },
+        { "type": "paragraph", "text": "You don't need all five at once; for most everyday tasks, role, context, and a clear task alone make a big difference, while format and examples matter most for recurring or style-sensitive work. What matters is that every part you leave out gives the model room to guess; the less room you leave, the more predictable the output." },
+        { "type": "heading", "text": "Three Techniques: Giving a Role, Step-by-Step Reasoning, Setting Constraints" },
+        { "type": "paragraph", "text": "On top of the five parts above, three simple techniques noticeably raise prompt quality." },
+        { "type": "paragraph", "text": "Giving a role (persona) means telling the model which perspective to answer from. Instead of “write a guide to software architecture,” saying “write like a backend architect with ten years of experience, explaining this to a junior developer” makes the model adjust its word choice, level of detail, and which topics it emphasizes to match that role. A role triggers a region of the model's training data associated with thousands of examples of that role." },
+        { "type": "paragraph", "text": "Step-by-step reasoning (chain-of-thought) is especially useful for multi-step, logic-heavy tasks (like “find the outliers in this data and explain why”): instead of asking for the answer directly, you ask the model to walk through the steps first and arrive at the conclusion after. This stops the model from skipping intermediate steps and jumping to a random-feeling answer; it visibly improves accuracy on numeric calculations, multi-condition decisions, and debugging-style tasks in particular." },
+        { "type": "paragraph", "text": "Setting constraints (including negative instructions) means telling the model what not to do, as well as what to do: “don't use technical jargon,” “stay under 200 words,” “don't suggest a price, just compare the options.” Most users only state what they want and never state what they don't want, even though the model's default tendencies (writing long, trying to touch on every angle, being overly cautious in its language) are often exactly what needs constraining." },
+        { "type": "paragraph", "text": "Used together, these three techniques stack on top of the five basic parts and give you control over the output's tone, accuracy, and length all at once." },
+        { "type": "heading", "text": "A Real Example: From a Bad Prompt to a Good One" },
+        { "type": "paragraph", "text": "Imagine you run an e-commerce business and want to draft replies to customer complaint emails. A bad prompt looks like this: “write a reply to this complaint.” The model will likely produce a generic apology, a generic “thank you for reaching out,” and a three-sentence message with no concrete resolution, because it has no context about the product, the order status, or your company's policy." },
+        { "type": "paragraph", "text": "A good prompt is built differently: you paste in the actual customer email, add your return policy (e.g. “free return within 14 days for a damaged item”), specify the tone (“friendly but professional, solution-focused rather than apologetic”), and request a format (“three short paragraphs, ending with a concrete next step”). The output might not land perfectly on the first try; that's when you give the model a targeted correction, something like “shorten the second paragraph, make the next step more concrete,” and run a second pass. After two or three rounds you reach a sendable draft, which is far faster than trying five or six times from a vague, generic prompt." },
+        { "type": "paragraph", "text": "After that first draft comes back, you kick off the second round with a single correction sentence, like “shorten the second paragraph, give the next step a firm date, and don't use the customer's name since this is a template.” The model sees its previous output together with the new instruction and changes only the part you flagged. A third round is usually just a small tone tweak (e.g. “make the last sentence a bit less formal”) and the draft becomes sendable. Those three rounds, in total, are far more efficient, both in time and in output quality, than trying to write one “perfect” prompt from scratch and retrying five or six times." },
+        { "type": "heading", "text": "What Breaking a Complex Task Into Steps Actually Looks Like" },
+        { "type": "paragraph", "text": "Instead of one giant ask like “put together a marketing strategy for me,” breaking the job into steps and working through them one at a time usually gives a far more consistent result: first ask the model to describe the target audience, then ask it to generate three message themes based on that description, then ask it to pick one theme and write the full copy. At each step, you feed the previous output back in as context for the next one. This is much more predictable than asking for everything at once and letting the model make every decision on its own, because at each step you've kept the number of blanks the model has to guess at small." },
+        { "type": "heading", "text": "The Most Common Prompt-Writing Mistakes" },
+        { "type": "list", "items": [
+          "Asking too generally: “write something” leaves a blank the model can fill in any direction at all.",
+          "Never giving context: the model doesn't know the details you know, and expecting it to “guess” anything you didn't state is a setup for disappointment.",
+          "Expecting a perfect result on the first try: writing a prompt isn't a one-shot task, it's a process that improves over short correction rounds.",
+          "Not specifying format: if you don't say what the output should look like, the model falls back on its own default style, which won't always fit your need.",
+          "Cramming everything into one long, sprawling prompt: instead of asking for a complex job in a single step, breaking the big job into small steps and feeding them in sequence usually produces a more consistent result."
+        ] },
+        { "type": "paragraph", "text": "Based on what experienced users tend to observe, roughly this pattern shows up — this isn't a precise measurement, just a general tendency:" },
+        { "type": "stats", "items": [
+          { "label": "Reaching a usable result with a vague, one-sentence prompt", "value": "typically 4-6 attempts/corrections" },
+          { "label": "Reaching it with a structured prompt (role, context, format, constraints)", "value": "typically 1-2 rounds" },
+          { "label": "Style/format consistency when a few-shot example is included", "value": "noticeably higher" }
+        ] },
+        { "type": "paragraph", "text": "Even a noticeably smarter model doesn't erase this gap, because the bottleneck was never the model's intelligence, it's how clearly you communicated what you wanted." },
+        { "type": "heading", "text": "Frequently Asked Questions" },
+        { "type": "subheading", "text": "Is prompt engineering still going to matter as models get smarter?" },
+        { "type": "paragraph", "text": "Models are genuinely getting better at handling ambiguity, that's true, but reading your mind will never be possible. No matter how capable a model gets, it can't know information you never stated. Prompt logic is, independent of the model's raw capability, the work of making clear what you actually told it — and that always pays off." },
+        { "type": "subheading", "text": "Why do I get a different answer when I ask the exact same prompt twice?" },
+        { "type": "paragraph", "text": "Most models run with some amount of randomness (temperature), which means the same input can produce more than one plausible output. This is an intentional design choice: you want variety in creative writing, but consistency in a calculation or a data-extraction task. When consistency matters, lowering the model's randomness setting, or constraining the output with a format (a template or a checklist), reduces the variation." },
+        { "type": "subheading", "text": "Does giving few-shot examples actually help?" },
+        { "type": "paragraph", "text": "Yes, usually more than a single instruction sentence, because the model sees exactly what you want instead of having it described. When style, tone, or format consistency matters (a brand voice, a report template), one or two examples get you a better result with fewer words than a long paragraph of instructions." },
+        { "type": "subheading", "text": "How long and detailed should a prompt be — is shorter better, or longer?" },
+        { "type": "paragraph", "text": "Neither is automatically right; the correct length depends on how ambiguous the task is. A simple, single-step task needs just a short, clear sentence; as the amount of context, format, and constraints the model needs to know grows, the prompt naturally grows with it. The rule of thumb: don't add unnecessary words, but don't leave out any important detail the model would otherwise have to guess at." },
+        { "type": "subheading", "text": "If I'm doing the same task repeatedly, does it make sense to build a reusable prompt template?" },
+        { "type": "paragraph", "text": "Absolutely, and at that point writing prompts stops being a one-off chore and becomes a small process. For recurring jobs like a weekly report summary, a customer-email draft, or a code-review checklist, fixing the role, format, and constraints once and only changing the variable part each time (the data, the customer's name, the date) improves consistency and removes the need to think from scratch every time. When a team shares these templates, the person-to-person “whose prompt is better” problem mostly disappears too." },
+        { "type": "paragraph", "text": "Once you understand this logic, you can answer “why did it answer like that” for yourself with any model, regardless of which company built it. If you want to go deeper into when fine-tuning, RAG, and prompting each actually make sense when integrating an LLM into your own work, take a look at our related piece; and if you want to talk through your own project, I'm always around." }
+      ]
+    }
   }
 ]
